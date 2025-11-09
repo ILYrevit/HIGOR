@@ -1,0 +1,5 @@
+{
+  "name": "Assistente de IA Bilíngue",
+  "description": "Um assistente de IA que pode conversar e traduzir entre português e inglês, com uma interface elegante e moderna. Este aplicativo demonstra as capacidades de conversação e tradução do Gemini.",
+  "requestFramePermissions": []
+}
